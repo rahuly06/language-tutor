@@ -1,5 +1,6 @@
-tutor # environment files
-__pychache__/
+tutor/
+.env
+__pycache__/
+*.py[cod]
+.venv/
 .ipynb_checkpoints/
-.env # secrets
-*.pyc # python bytecodes
